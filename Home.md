@@ -1,5 +1,7 @@
 # solid-connection-infra Wiki
 
+<img width="2284" height="428" alt="solid_connection_logo" src="https://github.com/user-attachments/assets/aee0edb8-a7b4-41c2-864b-11a0c74db61d" />
+
 **solid-connection** 서비스의 AWS 인프라를 Terraform으로 관리하는 IaC 레포지토리의 위키입니다.
 
 인프라 구성 결정의 배경, 팀 협업 방식, 운영 노하우를 이 위키에 기록하고 있습니다. 코드만으로는 전달하기 어려운 **"왜 이렇게 결정했는가"** 를 중심으로 문서를 작성합니다.
