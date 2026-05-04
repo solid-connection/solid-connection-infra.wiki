@@ -1,6 +1,14 @@
 # solid-connection-infra Wiki
 
-<img width="2284" height="170" alt="solid_connection_logo" src="https://github.com/user-attachments/assets/aee0edb8-a7b4-41c2-864b-11a0c74db61d" />
+<div style="width: 100%; aspect-ratio: 2284 / 170;">
+  <img 
+    src="https://github.com/user-attachments/assets/aee0edb8-a7b4-41c2-864b-11a0c74db61d" 
+    alt="solid_connection_logo" 
+    style="width: 100%; height: 100%; object-fit: contain;"
+  />
+</div>
+
+<br>
 
 **solid-connection** 서비스의 AWS 인프라를 Terraform으로 관리하는 IaC 레포지토리의 위키입니다.
 
